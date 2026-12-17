@@ -1,0 +1,5 @@
+estrela;0 ;0 
+caminho;0 2 5 8 ;0 3 6 8 
+ciclo;0 1 4 7 ;0 3 6 8 
+grelha;0 4 7 ;0 7 8 9 
+er;0 2 4 9 ;3 4 6 9 

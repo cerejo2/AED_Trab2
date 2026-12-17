@@ -1,0 +1,83 @@
+------------------------------------------------------------------------
+ Executando Suíte de Benchmarking dos Estudantes
+------------------------------------------------------------------------
+===================================================================================================
+ AED 2026/2027 - Template de Benchmarking para Conjuntos Dominantes (Estudantes)
+===================================================================================================
+
+===================================================================================================
+ DEMONSTRAÇÃO: Exemplo de Ensaio Experimental num Grafo Aleatório Erdős–Rényi (V = 10, p = 0.25)
+===================================================================================================
+ | Topologia      |   V |    E | Tipo    | Modo  |     Tempo (ms) | Subconjuntos   | OptS | OptWeight |
+ +----------------+-----+------+---------+-------+----------------+----------------+------+-----------+
+ | ER_Demo_V10    |  10 |    7 | Undir   | OUT   |     0.07 ms |       1024 |    5 |    72.51 |
+
+ E1 - Crescimento com V (ER, p = 0.25)
+ | E1_ER          |   4 |    2 | Undir   | OUT   |     0.00 ms |         16 |    2 |    37.48 |
+ | E1_ER          |   4 |    2 | Undir   | OUT   |     0.00 ms |         16 |    2 |    24.34 |
+ | E1_ER          |   6 |    4 | Undir   | OUT   |     0.00 ms |         64 |    3 |    49.98 |
+ | E1_ER          |   6 |    4 | Undir   | OUT   |     0.00 ms |         64 |    3 |    46.07 |
+ | E1_ER          |   8 |    6 | Undir   | OUT   |     0.01 ms |        256 |    4 |    44.17 |
+ | E1_ER          |   8 |    6 | Undir   | OUT   |     0.02 ms |        256 |    4 |    44.17 |
+ | E1_ER          |  10 |    7 | Undir   | OUT   |     0.06 ms |       1024 |    5 |    72.51 |
+ | E1_ER          |  10 |    7 | Undir   | OUT   |     0.06 ms |       1024 |    5 |    72.51 |
+ | E1_ER          |  12 |   16 | Undir   | OUT   |     0.27 ms |       4096 |    4 |    46.70 |
+ | E1_ER          |  12 |   16 | Undir   | OUT   |     0.30 ms |       4096 |    4 |    46.70 |
+ | E1_ER          |  14 |   21 | Undir   | OUT   |     2.46 ms |      16384 |    4 |    70.32 |
+ | E1_ER          |  14 |   21 | Undir   | OUT   |     2.89 ms |      16384 |    4 |    66.86 |
+ | E1_ER          |  16 |   26 | Undir   | OUT   |    11.10 ms |      65536 |    4 |    70.29 |
+ | E1_ER          |  16 |   26 | Undir   | OUT   |    12.95 ms |      65536 |    5 |    65.15 |
+ | E1_ER          |  18 |   33 | Undir   | OUT   |    41.70 ms |     262144 |    4 |    65.81 |
+ | E1_ER          |  18 |   33 | Undir   | OUT   |    47.93 ms |     262144 |    6 |    56.68 |
+ | E1_ER          |  20 |   42 | Undir   | OUT   |   230.82 ms |    1048576 |    5 |   107.95 |
+ | E1_ER          |  20 |   42 | Undir   | OUT   |   274.99 ms |    1048576 |    6 |    54.04 |
+ | E1_ER          |  22 |   51 | Undir   | OUT   |  1085.33 ms |    4194304 |    4 |    72.09 |
+ | E1_ER          |  22 |   51 | Undir   | OUT   |  1256.97 ms |    4194304 |    6 |    51.55 |
+ | E1_ER          |  24 |   64 | Undir   | OUT   |  5389.69 ms |   16777216 |    5 |    97.69 |
+ | E1_ER          |  24 |   64 | Undir   | OUT   |  6341.12 ms |   16777216 |    6 |    52.62 |
+
+ E2 - Efeito da densidade (ER, V = 16)
+ | E2_ER          |  16 |    5 | Undir   | OUT   |     2.39 ms |      65536 |   11 |   235.24 |
+ | E2_ER          |  16 |    5 | Undir   | OUT   |     2.51 ms |      65536 |   11 |   186.63 |
+ | E2_ER          |  16 |   26 | Undir   | OUT   |    11.16 ms |      65536 |    4 |    70.29 |
+ | E2_ER          |  16 |   26 | Undir   | OUT   |    13.24 ms |      65536 |    5 |    65.15 |
+ | E2_ER          |  16 |   52 | Undir   | OUT   |    19.84 ms |      65536 |    2 |    45.92 |
+ | E2_ER          |  16 |   52 | Undir   | OUT   |    23.19 ms |      65536 |    3 |    29.18 |
+ | E2_ER          |  16 |   85 | Undir   | OUT   |    26.46 ms |      65536 |    2 |    19.81 |
+ | E2_ER          |  16 |   85 | Undir   | OUT   |    30.77 ms |      65536 |    2 |     4.86 |
+ | E2_ER          |  16 |  100 | Undir   | OUT   |    26.86 ms |      65536 |    1 |     7.65 |
+ | E2_ER          |  16 |  100 | Undir   | OUT   |    32.41 ms |      65536 |    2 |     4.86 |
+
+ E3 - Topologias com V = 16
+ | E3_Estrela     |  16 |   15 | Undir   | OUT   |     9.49 ms |      65536 |    1 |    28.00 |
+ | E3_Estrela     |  16 |   15 | Undir   | OUT   |    10.90 ms |      65536 |    1 |    28.00 |
+ | E3_Caminho     |  16 |   15 | Undir   | OUT   |     7.70 ms |      65536 |    6 |   161.00 |
+ | E3_Caminho     |  16 |   15 | Undir   | OUT   |     8.38 ms |      65536 |    6 |   126.00 |
+ | E3_Ciclo       |  16 |   16 | Undir   | OUT   |     8.46 ms |      65536 |    6 |   195.00 |
+ | E3_Ciclo       |  16 |   16 | Undir   | OUT   |     9.60 ms |      65536 |    6 |   126.00 |
+ | E3_Grelha4x4   |  16 |   24 | Undir   | OUT   |    11.77 ms |      65536 |    4 |   125.00 |
+ | E3_Grelha4x4   |  16 |   24 | Undir   | OUT   |    13.56 ms |      65536 |    6 |    87.00 |
+ | E3_Completo    |  16 |  120 | Undir   | OUT   |    28.27 ms |      65536 |    1 |     1.00 |
+ | E3_Completo    |  16 |  120 | Undir   | OUT   |    32.63 ms |      65536 |    1 |     1.00 |
+ | E3_ER_p0.25    |  16 |   26 | Undir   | OUT   |    11.11 ms |      65536 |    4 |   126.00 |
+ | E3_ER_p0.25    |  16 |   26 | Undir   | OUT   |    13.00 ms |      65536 |    5 |    70.00 |
+
+ E4 - Grafos orientados: OUT contra IN (V = 16)
+ | E4_Estrela     |  16 |   15 | Digraph | OUT   |     7.93 ms |      65536 |    1 |    10.00 |
+ | E4_Estrela     |  16 |   15 | Digraph | IN    |     3.37 ms |      65536 |   15 |    15.00 |
+ | E4_Caminho     |  16 |   15 | Digraph | OUT   |     3.10 ms |      65536 |    8 |     8.00 |
+ | E4_Caminho     |  16 |   15 | Digraph | IN    |     3.57 ms |      65536 |    8 |     8.00 |
+ | E4_Ciclo       |  16 |   16 | Digraph | OUT   |     3.86 ms |      65536 |    8 |     8.00 |
+ | E4_Ciclo       |  16 |   16 | Digraph | IN    |     3.64 ms |      65536 |    8 |     8.00 |
+ | E4_ER_p0.25    |  16 |   53 | Digraph | OUT   |     9.33 ms |      65536 |    5 |    96.78 |
+ | E4_ER_p0.25    |  16 |   53 | Digraph | IN    |    12.99 ms |      65536 |    3 |    46.07 |
+
+ Galeria - grafos com V = 10 gravados em galeria/
+ estrela  |MDS| = 1   |MWDS| = 1
+ caminho  |MDS| = 4   |MWDS| = 4
+ ciclo    |MDS| = 4   |MWDS| = 4
+ grelha   |MDS| = 3   |MWDS| = 4
+ er       |MDS| = 4   |MWDS| = 4
+
+[SUCESSO] Resultados guardados em 'benchmark_results.csv'.
+===================================================================================================
